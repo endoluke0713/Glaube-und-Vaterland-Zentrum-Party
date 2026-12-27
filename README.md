@@ -1,4 +1,4 @@
-# Social Democracy: An Alternate History But Zentrum
+# Glaube und Vaterland: A Zentrum Alternate History
 
 ## Included Libraries
 
