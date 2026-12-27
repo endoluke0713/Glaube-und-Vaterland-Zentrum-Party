@@ -1,4 +1,4 @@
-# Social Democracy: An Alternate History
+# Social Democracy: An Alternate History But Zentrum
 
 ## Included Libraries
 
